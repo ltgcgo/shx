@@ -1,7 +1,7 @@
 # shx
 📜 Bash/PDKSH shell action executor. Never `npx` again.
 
-Documentation available at [kb.ltgc.cc](https://kb.ltgc.cc/shx/).
+Documentation available at [kb.ltgc.cc](https://kb.ltgc.cc/shx/). Now in SHA-256!
 
 ## Supported shells
 * AT&T `ksh`
